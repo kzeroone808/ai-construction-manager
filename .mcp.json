@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plan-to-field-ops": {
+      "type": "http",
+      "url": "https://app.plantofieldops.com/api/mcp"
+    }
+  }
+}
