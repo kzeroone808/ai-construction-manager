@@ -1,0 +1,36 @@
+{
+  "name": "ai-construction-manager",
+  "displayName": "AI Construction Manager",
+  "version": "1.0.0",
+  "description": "A virtual construction manager for Plan to Field Ops: your plan sheets explained in plain English, daily reports, task lists and job briefings, from your own projects.",
+  "author": {
+    "name": "Plan to Field Ops",
+    "email": "info@plantofieldops.com",
+    "url": "https://plantofieldops.com"
+  },
+  "homepage": "https://plantofieldops.com/connect",
+  "repository": "https://github.com/kzeroone808/ai-construction-manager",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "construction management",
+    "blueprints",
+    "plan reading",
+    "daily report",
+    "field log",
+    "inspector",
+    "contractor",
+    "civil",
+    "storm drain",
+    "bluebeam alternative",
+    "procore alternative"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://plantofieldops.com/connect",
+  "supportUrl": "https://plantofieldops.com/support",
+  "privacyPolicyUrl": "https://plantofieldops.com/privacy",
+  "termsOfServiceUrl": "https://plantofieldops.com/terms",
+  "network": {
+    "hosts": ["app.plantofieldops.com", "app.base44.com"]
+  }
+}
