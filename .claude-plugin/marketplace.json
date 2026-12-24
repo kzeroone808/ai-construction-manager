@@ -1,0 +1,21 @@
+{
+  "name": "plantofieldops",
+  "owner": {
+    "name": "Plan to Field Ops",
+    "email": "info@plantofieldops.com",
+    "url": "https://plantofieldops.com"
+  },
+  "metadata": {
+    "description": "Plugins from Plan to Field Ops, the virtual AI construction manager."
+  },
+  "plugins": [
+    {
+      "name": "ai-construction-manager",
+      "source": "./",
+      "description": "A virtual construction manager for Plan to Field Ops: plan sheets explained in plain English, daily reports, task lists and job briefings from your own projects.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["construction", "construction-management", "blueprints", "daily-report", "field-log"]
+    }
+  ]
+}
