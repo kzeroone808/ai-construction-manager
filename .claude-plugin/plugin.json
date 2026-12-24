@@ -25,12 +25,9 @@
     "bluebeam alternative",
     "procore alternative"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://plantofieldops.com/connect",
   "supportUrl": "https://plantofieldops.com/support",
   "privacyPolicyUrl": "https://plantofieldops.com/privacy",
-  "termsOfServiceUrl": "https://plantofieldops.com/terms",
-  "network": {
-    "hosts": ["app.plantofieldops.com", "app.base44.com"]
-  }
+  "termsOfServiceUrl": "https://plantofieldops.com/terms"
 }
