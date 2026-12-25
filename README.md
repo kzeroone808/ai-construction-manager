@@ -1,6 +1,6 @@
 # AI Construction Manager
 
-A virtual construction manager inside Claude, powered by [Plan to Field Ops](https://plantofieldops.com): your own plan sheets explained in plain English, daily reports written from your field notes, task lists the whole crew sees, and a morning briefing on where each job stands.
+A virtual construction manager inside Claude, powered by [Plan to Field Ops](https://plantofieldops.com): your own plan sheets explained in plain English, conflicts flagged before you order, daily reports written from your field notes, task lists the whole crew sees, and a morning briefing on where each job stands.
 
 It is built for the people who run work from the plans every day: inspectors, foremen, superintendents, project engineers, small contractors and construction students.
 
@@ -8,6 +8,7 @@ It is built for the people who run work from the plans every day: inspectors, fo
 
 - "Brief me on the Pualani Street job." → where the job stands, what got done this week, what's open, what needs a call.
 - "What does sheet C-3 show? Explain it for a new laborer."
+- "Anything I should check on these plans before I order the pipe?" → the conflicts and field checks the readings flagged, with the sheet for each, and RFI wording if you want it.
 - "Where are the storm drain manholes, and what are their rim and invert elevations?"
 - "What does SDMH stand for on this set?"
 - "Add to today's daily report: set CB-2, crew of 4, 6 hours, backfilled to subgrade."
@@ -21,6 +22,7 @@ It is built for the people who run work from the plans every day: inspectors, fo
   - `job-briefing`: a status briefing from the project's records
   - `daily-report`: turn field notes into a report entry and save it
   - `plan-questions`: answer plan questions from the read sheets, with the sheet each fact came from
+  - `plan-check`: gather the conflicts and things to verify before ordering, digging or setting, and draft the RFI wording
   - `task-tracking`: add, check off and triage tasks
   - `progress-update`: write an owner, client or PM update from the daily reports
   - `account-and-access`: setup, plans, trial limits and what each refusal means
@@ -32,7 +34,7 @@ It is built for the people who run work from the plans every day: inspectors, fo
 | `plan_status` | Your plan, trial reads left, approval state | No |
 | `list_projects` | Projects you and your crews can open | No |
 | `get_project` | Overview: sheets, open tasks, recent reports, field activity | No |
-| `get_sheet` | Plain-English reading of a sheet already read | No |
+| `get_sheet` | Plain-English reading of a sheet already read, with its things-to-check list | No |
 | `search_plans` | Where something appears across the read sheets | No |
 | `daily_reports` | Reports and field log for a date range (up to 31 days) | No |
 | `lookup_abbreviations` | Spell out plan abbreviations, with the set's own legend | No |
@@ -54,6 +56,10 @@ Claude sees these with an `invoke_` prefix (for example `invoke_get_sheet`). Not
 ```
 
 Then run `/mcp` and sign in when the `plan-to-field-ops` server asks.
+
+## Try it without your own plans
+
+A new account with no projects sees a built-in sample job, a fictional storm drain replacement with its sheets read, tasks, photos and a daily report, so every skill has something to work on from the first minute. Your own jobs take its place once you save them in the app while signed in.
 
 ## What you need
 
