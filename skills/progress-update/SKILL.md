@@ -1,6 +1,6 @@
 ---
 name: progress-update
-description: Write a progress update, weekly summary or owner/client/PM email about a construction job from its Plan to Field Ops daily reports and field log. Use when the person asks for an update for the owner, engineer, PM, client or office, or a weekly or monthly summary of a job.
+description: Write a progress update, weekly or monthly summary, or an email to the owner, client, engineer, PM or office about a construction job, from its Plan to Field Ops daily reports and field log. Use when the person asks for an update, a status email, a recap for someone who wasn't on site, or talking points for an owner or progress meeting.
 ---
 
 # Progress update
@@ -19,7 +19,7 @@ An update is written for someone who wasn't on site: the owner, the engineer, th
 - **Summary**: two or three sentences on where the job stands.
 - **Completed this period**: bullets with dates, locations (station, street, structure) and quantities as recorded.
 - **In progress / next**: what the latest reports say is underway, and what's next only if a report says it.
-- **Issues and decisions needed**: conflicts, items waiting on the engineer or owner, delays, with the date they were first noted.
+- **Issues and decisions needed**: conflicts, items waiting on the engineer or owner, delays, with the date they were first noted. Field-log entries flagged `issue` or `followup` belong here.
 - **Inspections and tests**: what was inspected or tested, by whom, result.
 - Sign-off in the person's name and role if they gave it; otherwise leave a placeholder.
 
@@ -29,5 +29,6 @@ Adjust the length and tone to the reader: a client gets plainer language and few
 
 - No percent complete, schedule dates, costs or forecasts unless the records contain them or the person supplies them. If they ask for one, ask for the number.
 - Keep problems in. An update that hides the open issues is worse than none; state them plainly and briefly.
+- A day whose report is still a `draft` hasn't been finalized: use it, and tell the person which days were drafts so they can finalize before sending.
 - Photos and videos in the field log are referenced by what they show and when ("3 photos of CB-2 after backfill, Dec 18"); the person attaches them from the app.
 - Offer to add any follow-ups that surfaced as tasks (see task tracking), but don't add them unasked.
