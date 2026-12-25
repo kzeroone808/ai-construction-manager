@@ -1,8 +1,8 @@
 {
   "name": "ai-construction-manager",
   "displayName": "AI Construction Manager",
-  "version": "1.0.0",
-  "description": "A virtual construction manager for Plan to Field Ops: your plan sheets explained in plain English, daily reports, task lists and job briefings, from your own projects.",
+  "version": "1.1.0",
+  "description": "A virtual construction manager for Plan to Field Ops: your plan sheets explained in plain English, conflicts flagged before you order, daily reports, task lists and job briefings, all from your own projects.",
   "author": {
     "name": "Plan to Field Ops",
     "email": "info@plantofieldops.com",
@@ -18,6 +18,10 @@
     "plan reading",
     "daily report",
     "field log",
+    "plan check",
+    "rfi",
+    "superintendent",
+    "foreman",
     "inspector",
     "contractor",
     "civil",
